@@ -1,0 +1,11 @@
+Coloque nesta pasta os arquivos da fonte Hind Kochi, com estes nomes:
+
+HindKochi-Light.otf
+HindKochi-Regular.otf
+HindKochi-Medium.otf
+HindKochi-SemiBold.otf
+HindKochi-Bold.otf
+
+Onde baixar: GitHub "itfoundry/hind-kochi", pasta "build".
+O site já está configurado para usar esses arquivos. Se a pasta ficar vazia,
+o navegador usa a fonte Hind (mesma família, vem do Google Fonts).
